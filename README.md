@@ -59,5 +59,10 @@ const usersObject = [
 Compare and contrast these two options. Which would _you_ choose and why? What are the tradeoffs of each container? Consider how the container you choose makes it easy / difficult to find a user, to iterate through the users, etc...
 
 ### Response
+An array of objects is good for looping through users.
+An object of objects is good for fast lookups by username.
+I’d choose the object of objects because it’s quicker to find a specific user. Arrays are easier to iterate over, but slower for lookups.
+Objects are faster for lookups, but harder to loop through.
+Finding a user is easier with an object.
+Iterating through all users is easier with an array
 
-Add your response here...
